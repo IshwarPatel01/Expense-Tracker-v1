@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Expense Tracker</h1>
+</header>
+
+<main>
+
+<section class="expense">
+
+    <div class="expense__controls">
+
+        <input
+            type="text"
+            class="expense__title-input"
+            placeholder="Expense Title"
+        >
+
+        <input
+            type="number"
+            class="expense__amount-input"
+            placeholder="Amount"
+        >
+
+        <select class="expense__category">
+
+            <option value="">Choose Category</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Bills">Bills</option>
+            <option value="Entertainment">Entertainment</option>
+
+        </select>
+
+        <input
+            type="date"
+            class="expense__date"
+        >
+
+        <button class="expense__add-btn">
+            Add Expense
+        </button>
+
+    </div>
+
+
+    <div class="expense__filters">
+
+        <input
+            type="text"
+            class="expense__search"
+            placeholder="Search Expense..."
+        >
+
+        <select class="expense__filter-category">
+
+            <option value="All">All Categories</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Bills">Bills</option>
+            <option value="Entertainment">Entertainment</option>
+
+        </select>
+
+    </div>
+
+
+    <div class="expense__stats">
+
+        <div class="stat-box">
+
+            <h3>Total Expenses</h3>
+
+            <p class="expense__total-count">
+                0
+            </p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h3>Total Amount</h3>
+
+            <p class="expense__total-amount">
+                ₹0
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="expense__list">
+
+        <!-- Dynamic Expense Cards -->
+
+        <!--
+
+        <article class="expense-card">
+
+            <h2>Lunch</h2>
+
+            <p>₹250</p>
+
+            <p>Food</p>
+
+            <p>2026-07-04</p>
+
+            <div class="expense-card__actions">
+
+                <button class="expense-card__edit-btn">
+                    Edit
+                </button>
+
+                <button class="expense-card__delete-btn">
+                    Delete
+                </button>
+
+            </div>
+
+        </article>
+
+        -->
+
+    </div>
+
+</section>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
